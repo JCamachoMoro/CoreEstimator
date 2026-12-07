@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "CoreEstimator"
+type: software
+authors:
+  - family-names: "Camacho"
+    given-names: "Jesús"
+    orcid: "https://orcid.org/0000-0002-2527-7351"
+    affiliation: "Universidad Miguel Hernández de Elche"
+  - family-names: "Gonçalves-Dosantos"
+    given-names: "Juan Carlos"
+    orcid: "https://orcid.org/0000-0003-1578-8411"
+    affiliation: "Universidad Miguel Hernández de Elche"
+  - family-names: "Sánchez-Soriano"
+    given-names: "Joaquín"
+    orcid: "https://orcid.org/0000-0002-0458-2971"
+    affiliation: "Universidad Miguel Hernández de Elche"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/JCamachoMoro/CoreEstimator"
+url: "https://github.com/JCamachoMoro/CoreEstimator"
