@@ -2,6 +2,12 @@
 
 Python implementation and numerical experiments for *A Linear Programming Approach to Inner Approximate the Core in Cooperative Games*.
 
+If you use CoreEstimator in your research, please cite:
+
+> Camacho, J., Gonçalves-Dosantos, J. C., & Sánchez-Soriano, J.
+> A Linear Programming Approach to Inner Approximate the Core
+> in Cooperative Games. *Expert Systems* (under review).
+
 The estimator solves a sequence of linear programs with sampled objective vectors. The convex hull of the distinct optimal extreme allocations is an inner approximation of the core. Every point of this hull satisfies the original coalitional rationality and efficiency constraints.
 
 ## Installation
