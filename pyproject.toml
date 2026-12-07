@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "core-estimation"
+version = "0.1.0"
+description = "LP-based inner approximation of the core of cooperative games"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "highspy==1.8.0",
+    "numpy==2.2.4",
+    "scipy==1.15.2",
+    "threadpoolctl==3.6.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["core_estimation*"]
